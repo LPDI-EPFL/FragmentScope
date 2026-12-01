@@ -67,6 +67,7 @@ Tools:
 
 ### Preparing surfaces
 Note: use created environment 
+Building Database 1 and 2   → data/README.md
 
 ```shell
 python -W ignore prepare_surfaces.py \
@@ -106,10 +107,11 @@ python -W ignore fragment_search.py \
                  --max_validation 10000 \
                  --icp point-to-point
 ```
+# Training the encoder
+Following instructions ad the code in a folder       → ple/README.md
+
 
 # Fragment-based small molecules design pipeline
 
-Code with corresponding steps provided in a folder
-```shell
-./design
-```
+Code with corresponding steps provided in a folder  → design/README.md
+
